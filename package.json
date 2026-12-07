@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.547",
+    "@remotion/cli": "^4.0.549",
     "@remotion/player": "^4.0.431",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
