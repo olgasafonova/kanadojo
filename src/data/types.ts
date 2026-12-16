@@ -30,7 +30,7 @@ export interface ReviewRecord {
   char: string;
   easeFactor: number; // 1.3 - 2.5 (starts at 2.5)
   interval: number; // days until next review
-  nextReview: string; // ISO date string
+  nextReview: string; // local calendar date, YYYY-MM-DD
   repetitions: number;
   lastQuality: number;
 }

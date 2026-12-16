@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "kanadojo",
+  "project_id": "a67f10b9-19e9-43f6-8b00-c8a6187d9cab"
+}
